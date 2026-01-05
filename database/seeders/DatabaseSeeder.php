@@ -20,14 +20,14 @@ class DatabaseSeeder extends Seeder
         // ]);
         $this->call(UserSeeder::class);
         $this->call(TermSeeder::class);
-        $this->call(SubjectSeeder::class);
+        // $this->call(SubjectSeeder::class);
         $this->call(AcademicYearSeeder::class);
         $this->call(DaySeeder::class);
         $this->call(BlockSeeder::class);
         $this->call(LoadTypeSeeder::class);
-        $this->call(ClassroomSeeder::class);
-        $this->call(FacultySeeder::class);
-        $this->call(DesignationSeeder::class);
+        // $this->call(ClassroomSeeder::class);
+        // $this->call(FacultySeeder::class);
+        // $this->call(DesignationSeeder::class);
         $this->call(SignatorySeeder::class);
     }
 }

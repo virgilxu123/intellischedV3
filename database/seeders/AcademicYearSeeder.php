@@ -15,7 +15,7 @@ class AcademicYearSeeder extends Seeder
     {
         DB::table('academic_years')->insert([
             [
-                'year_start' => '2023'
+                'year_start' => now()->year - 1,
             ],
         ]);
     }
