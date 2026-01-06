@@ -39,7 +39,7 @@
                             data-year="{{ $yearLevel }}" 
                             data-academicYearTerm="{{$academicYearTerm->id}}" 
                             onclick="showBlockDetails(this)">
-                            {{ $yearMapping[$yearLevel] ?? '' }} CS - {{ $block->block }}
+                            {{ $yearMapping[$yearLevel] ?? '' }} - {{ $block->block }}
                         </div>
                     @endforeach
                 @endforeach

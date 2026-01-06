@@ -14,16 +14,16 @@ class DesignationSeeder extends Seeder
     public function run(): void
     {
         DB::table('designations')->insert([
-            [
-                'Designation' => 'ICT Director',
-                'Units' => '12',
-                'unique' => 1,
-            ],
-            [
-                'Designation' => 'System Administrator',
-                'Units' => '6',
-                'unique' => 1,
-            ],
+            // [
+            //     'Designation' => 'ICT Director',
+            //     'Units' => '12',
+            //     'unique' => 1,
+            // ],
+            // [
+            //     'Designation' => 'System Administrator',
+            //     'Units' => '6',
+            //     'unique' => 1,
+            // ],
             [
                 'Designation' => 'Program Coordinator',
                 'Units' => '3',
@@ -44,11 +44,11 @@ class DesignationSeeder extends Seeder
                 'Units' => '6',
                 'unique' => 1,
             ],
-            [
-                'Designation' => 'ACSS Adviser',
-                'Units' => '3',
-                'unique' => 1,
-            ],
+            // [
+            //     'Designation' => 'ACSS Adviser',
+            //     'Units' => '3',
+            //     'unique' => 1,
+            // ],
             [
                 'Designation' => 'Research Coordinator',
                 'Units' => '3',

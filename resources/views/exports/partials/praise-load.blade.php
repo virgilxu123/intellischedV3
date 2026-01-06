@@ -406,7 +406,7 @@
         </tr>
         <tr>
             <td style="width: 50%; text-align: center; font-size:10px;padding-top: 5px;">
-                <span"><u><b>ESMAEL V. MALIBERAN, DIT</b></u></span><br>
+                <span><u><b>{{ strtoupper($departmentChair?->first_name )}} {{ $departmentChair?->middle_initial }} {{ strtoupper($departmentChair?->last_name) }}, {{ strtoupper($departmentChair?->educ_qualification) }}</b></u></span><br>
                 <span><i>Department Chairperson</i></span>
             </td>
             <td style="width: 50%; text-align: center; font-size:10px;padding-top: 5px;">
@@ -419,11 +419,11 @@
         </tr>
         <tr>
             <td style="width: 50%; text-align: center; font-size:10px;padding-top: 10px;">
-                <span"><u><b>BORN CHRISTIAN ISIP, DTE</b></u></span><br>
-                <span><i>Dean, CITE</i></span>
+                <span><u><b>{{ strtoupper($dean?->first_name) }} {{ $dean?->middle_initial }} {{ strtoupper($dean?->last_name) }}, {{ strtoupper($dean?->educ_qualification) }}</b></u></span><br>
+                <span><i>Dean, CAS</i></span>
             </td>
             <td style="width: 50%; text-align: center; font-size:10px;padding-top: 10px;">
-                <span"><u><b>{{strtoupper($campusDirector->first_name)}} {{strtoupper($campusDirector->middle_initial)}}. {{ strtoupper($campusDirector->last_name) }}, {{$campusDirector->educ_qualification}}</b></u></span><br>
+                <span><u><b>{{strtoupper($campusDirector->first_name)}} {{strtoupper($campusDirector->middle_initial)}}. {{ strtoupper($campusDirector->last_name) }}, {{$campusDirector->educ_qualification}}</b></u></span><br>
                 <span><i>Campus Director, Nemsu Main</i></span>
             </td>
         </tr>
@@ -435,7 +435,7 @@
         </tr>
         <tr>
             <td colspan="2" style="text-align: center; font-size:10px;padding-top: 10px;">
-                <span"><u><b>{{strtoupper($VPForAcadAffairs->first_name)}} {{strtoupper($VPForAcadAffairs->middle_initial)}}. {{ strtoupper($VPForAcadAffairs->last_name) }}, {{$VPForAcadAffairs->educ_qualification}}</b></u></span><br>
+                <span><u><b>{{strtoupper($VPForAcadAffairs->first_name)}} {{strtoupper($VPForAcadAffairs->middle_initial)}}. {{ strtoupper($VPForAcadAffairs->last_name) }}, {{$VPForAcadAffairs->educ_qualification}}</b></u></span><br>
                 <span><i>Vice President for Academic Affairs</i></span>
             </td>
         </tr>

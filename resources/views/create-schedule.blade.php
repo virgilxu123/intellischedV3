@@ -512,13 +512,13 @@
                             if(classSchedule.class_type=='lecture') {
                                 let yearLevel;
                                 if (classSchedule.subject.year_level === 'First Year') {
-                                    yearLevel = '1CS';
+                                    yearLevel = '1';
                                 } else if (classSchedule.subject.year_level === 'Second Year') {
-                                    yearLevel = '2CS';
+                                    yearLevel = '2';
                                 } else if (classSchedule.subject.year_level === 'Third Year') {
-                                    yearLevel = '3CS';
+                                    yearLevel = '3';
                                 } else if (classSchedule.subject.year_level === 'Fourth Year') {
-                                    yearLevel = '4CS';
+                                    yearLevel = '4';
                                 }
     
                                 let html = `<tr class="class-schedule-row animate fadeIn" data-faculty-id="${classSchedule.faculty_id}">

@@ -33,7 +33,13 @@ class ExportController extends Controller
         $praiseLoad = $faculty->praiseLoad($academicYearTerm);
         $campusDirector = Signatory::where('position', 'Campus Director')->first();
         $VPForAcadAffairs = Signatory::where('position', 'Vice President for Academic Affairs')->first();
-        $pdf = PDF::loadView('exports.faculty-load-view-pdf', ['faculty' => $faculty, 'academicYearTerm' => $academicYearTerm, 'designations' => $designations, 'classes' => $classes, 'regularLoad' => $regularLoad, 'overLoad' => $overLoad, 'emergencyLoad' => $emergencyLoad, 'praiseLoad' => $praiseLoad, 'designationLoad' => $designationLoad, 'campusDirector'=>$campusDirector, 'VPForAcadAffairs'=>$VPForAcadAffairs, 'mandatoryDeLoading'=>$mandatoryDeLoading, 'specialAssignment'=>$specialAssignment]);
+        $departmentChair = Faculty::whereHas('designations', function ($query) {
+                                $query->where('designation', 'Department Chair');
+                            })->first();
+        $dean = Faculty::whereHas('designations', function ($query) {
+                                $query->where('designation', 'College Dean');
+                            })->first();        
+        $pdf = PDF::loadView('exports.faculty-load-view-pdf', ['faculty' => $faculty, 'academicYearTerm' => $academicYearTerm, 'designations' => $designations, 'classes' => $classes, 'regularLoad' => $regularLoad, 'overLoad' => $overLoad, 'emergencyLoad' => $emergencyLoad, 'praiseLoad' => $praiseLoad, 'designationLoad' => $designationLoad, 'campusDirector'=>$campusDirector, 'VPForAcadAffairs'=>$VPForAcadAffairs, 'mandatoryDeLoading'=>$mandatoryDeLoading, 'specialAssignment'=>$specialAssignment, 'departmentChair'=>$departmentChair, 'dean'=>$dean]);
         return $pdf->stream();
     }
 }
